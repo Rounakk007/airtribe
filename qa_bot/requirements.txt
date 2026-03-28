@@ -1,0 +1,8 @@
+anthropic
+requests
+beautifulsoup4
+lxml
+chromadb
+fastapi
+uvicorn
+python-dotenv
